@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Blog preview card</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      @font-face {
+        font-family: "figtree light";
+        src: url("../blog-preview-card-main/assets/fonts/Figtree-VariableFont_wght.ttf")
+          format("truetype");
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: rgba(231, 192, 19, 0.879);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card {
+        background-color: #fff;
+        font-family: figtree light;
+        width: 320px;
+        border: 1px solid black;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 8px 8px 0px black;
+        margin: 25px;
+      }
+      .card img {
+        border-radius: 10px;
+      }
+      .learning {
+        display: block;
+        width: fit-content;
+        font-weight: bold;
+        background-color: rgba(231, 192, 19, 0.879);
+        padding: 6px 12px;
+        border-radius: 5px;
+        margin: 10px 0px 15px;
+      }
+
+      .card-body {
+        margin: 20px 0px;
+      }
+      .card-body h1 {
+        font-size: 23px;
+        font-weight: 800;
+      }
+      p {
+        font-size: 15px;
+        line-height: 22px;
+        font-weight: 600;
+        color: gray;
+      }
+      .learning + span {
+        font-weight: 450;
+      }
+      .footer {
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        font-weight: 800;
+      }
+      .footer img {
+        width: 35px;
+        margin-right: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="image">
+        <img
+          style="width: 100%"
+          src="../blog-preview-card-main/assets/images/illustration-article.svg"
+          alt="image"
+        />
+      </div>
+      <div class="card-body">
+        <span class="learning">Learning</span>
+        <span>Published 21 Dec 2023</span>
+        <h1>HTML & CSS foundations</h1>
+        <p>
+          These languages are the backbone of every website, definin structure,
+          content, and presentation.
+        </p>
+      </div>
+      <div class="footer">
+        <img
+          src="../blog-preview-card-main/assets/images/image-avatar.webp"
+          alt=""
+        />
+        <span>Greg Hooper</span>
+      </div>
+    </div>
+  </body>
+</html>
